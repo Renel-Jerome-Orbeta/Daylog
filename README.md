@@ -1,4 +1,4 @@
-# Habit & Daily Check-In Tracker
+# Daylog
 
 A **Habit & Daily Check-In Tracker** built with PHP (8.6+) and SQLite via `PDO`.
 
